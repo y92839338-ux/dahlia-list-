@@ -6,6 +6,11 @@
 | --- | --- | --- |
 | 푸우1(리치골드) | 180~200cm | ![푸우1(리치골드)](images/pooh1.jpg) |
 | 바빌론미쉘(꽃친구 블로그) | 정보 없음 | ![바빌론미쉘(꽃친구 블로그)](images/babylon_michelle.jpg) |
+| 프레야파소도블레2(꽃친구 블로그) | 정보 없음 | ![프레야파소도블레2(꽃친구 블로그)](images/freya2.jpg) |
+| 빨강퐁퐁 | 정보 없음 | ![빨강퐁퐁](images/red_pompon.jpg) |
+| 진세(네이버 다알리아 사랑 카페) | 100~140cm | ![진세(네이버 다알리아 사랑 카페)](images/jinse.jpg) |
+| 모래(꽃친구 블로그) | 정보 없음 | ![모래(꽃친구 블로그)](images/morae.jpg) |
+| 고터다홍1(꽃친구 블로그) | 정보 없음 | ![고터다홍1(꽃친구 블로그)](images/goter1.jpg) |
 
 ## 보기 좋게 담아 둔 파일
 
@@ -13,4 +18,4 @@
 
 ## 출처
 
-- 꽃 사진: [다알리아 도감](https://zqzwzq.github.io/dahlia-dogam/)
+- 꽃 사진: [다알리아 도감](https://zqzwzq.github.io/dahlia-dogam/) (`빨강퐁퐁`은 사용자 제공 사진)
