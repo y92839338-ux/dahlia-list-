@@ -46,5 +46,23 @@
     "height": "150~200cm",
     "image": "images/suffusion1.jpg",
     "source_thumb_url": "https://zqzwzq.github.io/dahlia-dogam/thumbs/4382da79-7796-813f-b0ee-e2d8c15904cd.jpg"
+  },
+  {
+    "name": "글로리오사1(리치골드)",
+    "height": "150~160cm",
+    "image": "images/gloriosa1.jpg",
+    "source_thumb_url": "https://zqzwzq.github.io/dahlia-dogam/thumbs/4382da79-7796-81c8-a03d-ee5a9c425d14.jpg"
+  },
+  {
+    "name": "콘트라스트1(별빛하나)",
+    "height": "120cm",
+    "image": "images/contrast1.jpg",
+    "source_thumb_url": "https://zqzwzq.github.io/dahlia-dogam/thumbs/4382da79-7796-8198-9ca4-e0fb1fe1eb65.jpg"
+  },
+  {
+    "name": "레이크 온타리오1(별빛하나)",
+    "height": "80~100cm",
+    "image": "images/ontario1.jpg",
+    "source_thumb_url": "https://zqzwzq.github.io/dahlia-dogam/thumbs/4382da79-7796-81ee-9218-cd561e398b78.jpg"
   }
 ]
