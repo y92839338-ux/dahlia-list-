@@ -115,7 +115,7 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="images/tabledancer1.jpg" width="180" height="180" alt="테비블댄서1(리치골드)" /><br/>
+      <img src="images/tabledancer2.jpg" width="180" height="180" alt="테비블댄서1(리치골드)" /><br/>
       <strong>테비블댄서1(리치골드)</strong><br/>
       키: 80~100cm
     </td>
