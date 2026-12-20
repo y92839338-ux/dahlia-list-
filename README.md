@@ -19,7 +19,7 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="images/rebecca3.jpg" width="180" alt="레베카 월드3(별빛하나)" /><br/>
+      <img src="images/rebecca2.jpg" width="180" alt="레베카 월드3(별빛하나)" /><br/>
       <strong>레베카 월드3(별빛하나)</strong><br/>
       키: 120~150cm
     </td>
